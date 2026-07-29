@@ -1,0 +1,23 @@
+.task-list {
+    text-align: center;
+}
+
+
+.task-actions {
+    margin: 20px 0;
+}
+
+
+
+.task-list input {
+    padding: 10px;
+    width: 250px;
+}
+
+@media (max-width: 600px) {
+
+  .task-list input {
+    width: 90%;
+  }
+
+}

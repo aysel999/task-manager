@@ -1,0 +1,15 @@
+.task {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: white;
+  padding: 12px;
+  margin: 10px auto;
+  max-width: 450px;
+  border-radius: 8px;
+}
+
+.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
